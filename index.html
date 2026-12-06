@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Blocklimb – Blokları yerleştir, kuleye tırman | SoffyGame</title>
+<meta name="description" content="Blocklimb: çevrimdışı bir blok bulmaca oyunu. Blokları yerleştir, satırları patlat, güçlerini seç ve kuleye tırman.">
+<meta property="og:title" content="Blocklimb – SoffyGame">
+<meta property="og:description" content="Blokları yerleştir, satırları patlat, kuleye tırman.">
+<meta property="og:image" content="img/banner.jpg">
+<link rel="icon" href="img/icon.png">
+<style>
+  :root { --sand:#efe2cc; --cream:#fff6e4; --brown:#4a2c17; --gold:#f5b335; --gold-d:#d98e12; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif; background:var(--sand); color:var(--brown); line-height:1.6; }
+  a { color:inherit; }
+  .hero { background:linear-gradient(180deg,#f7a86a 0%,#e9886b 55%,var(--sand) 100%); text-align:center; padding:28px 16px 48px; }
+  .hero img.banner { width:100%; max-width:900px; border-radius:20px; box-shadow:0 12px 32px rgba(74,44,23,.35); }
+  .hero h1 { font-size:2.4rem; margin:24px 0 6px; }
+  .hero p { font-size:1.2rem; margin:0 auto; max-width:560px; }
+  .btn { display:inline-block; margin-top:22px; padding:14px 30px; background:var(--gold); color:var(--brown); font-weight:700; border-radius:14px; text-decoration:none; box-shadow:0 4px 0 var(--gold-d); }
+  .btn.soon { opacity:.85; cursor:default; }
+  main { max-width:900px; margin:0 auto; padding:24px 16px 8px; }
+  h2 { font-size:1.6rem; margin:36px 0 12px; }
+  .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
+  .card { background:var(--cream); border-radius:16px; padding:16px 18px; box-shadow:0 3px 0 rgba(74,44,23,.15); }
+  .card h3 { margin:0 0 6px; font-size:1.1rem; }
+  .card p { margin:0; font-size:.97rem; }
+  .shots { display:flex; gap:14px; overflow-x:auto; padding:6px 2px 14px; scroll-snap-type:x mandatory; }
+  .shots img { height:420px; border-radius:18px; box-shadow:0 6px 18px rgba(74,44,23,.3); scroll-snap-align:start; }
+  footer { text-align:center; padding:36px 16px 48px; font-size:.95rem; }
+  footer img { width:64px; border-radius:14px; }
+</style>
+</head>
+<body>
+<header class="hero">
+  <img class="banner" src="img/banner.jpg" alt="Blocklimb – SoffyGame maskotu bloklardan oluşan kuleye tırmanıyor">
+  <h1>Blocklimb</h1>
+  <p>Blokları yerleştir, satırları patlat, kuleye tırman. Ne kadar yükseğe çıkabilirsin?</p>
+  <a class="btn soon" href="#">Google Play'de çok yakında</a>
+</header>
+
+<main>
+  <h2>Nasıl oynanır?</h2>
+  <div class="features">
+    <div class="card"><h3>🧩 Yerleştir</h3><p>8x8'lik tahtaya her seferinde üç parçadan birini sürükleyip bırak. Dolan satır ya da sütun patlar.</p></div>
+    <div class="card"><h3>🎯 Hedefi geç</h3><p>Her katın bir hedef puanı ve sınırlı hamlesi var. Hedefi aşarsan fazla puan ve kalan hamlelerin sonraki kata miras kalır.</p></div>
+    <div class="card"><h3>🔥 Combo yap</h3><p>Art arda patlattıkça combo çarpanı büyür, puanlar katlanır.</p></div>
+    <div class="card"><h3>✨ Güç seç</h3><p>Her kat sonunda yerçekimi, bomba, cep, altın hücre ve daha fazlası arasından bir güç seç; stratejini kendin kur.</p></div>
+    <div class="card"><h3>🧠 Akıllı el</h3><p>Tahtada kapalı bir boşluk kalırsa tam oturan parça sıkça elinde belirir. Sıkışmak zorunda değilsin.</p></div>
+    <div class="card"><h3>📴 Çevrimdışı</h3><p>İnternet gerekmez. Hesap, kayıt, takip yok. Sadece oyna.</p></div>
+  </div>
+
+  <h2>Ekran görüntüleri</h2>
+  <div class="shots">
+    <img src="img/shot1.jpg" alt="Başlangıç ekranı" loading="lazy">
+    <img src="img/shot2.jpg" alt="Oyun tahtası" loading="lazy">
+    <img src="img/shot3.jpg" alt="Patlama efekti" loading="lazy">
+    <img src="img/shot4.jpg" alt="Kat tamamlandı, güç seçimi" loading="lazy">
+    <img src="img/shot5.jpg" alt="Başlangıç bonusu" loading="lazy">
+  </div>
+</main>
+
+<footer>
+  <img src="img/icon.png" alt="Blocklimb ikonu"><br>
+  <strong>SoffyGame</strong><br>
+  <a href="privacy.html">Gizlilik Politikası</a>
+</footer>
+</body>
+</html>
