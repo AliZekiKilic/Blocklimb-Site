@@ -1,25 +1,28 @@
 <!DOCTYPE html>
-<html lang="tr">
+<html lang="tr" data-title-tr="Blocklimb – Blokları yerleştir, kuleye tırman | SoffyGame" data-title-en="Blocklimb – Place blocks, climb the tower | SoffyGame">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Blocklimb – Blokları yerleştir, kuleye tırman | SoffyGame</title>
-<meta name="description" content="Blocklimb: çevrimdışı bir blok bulmaca oyunu. Blokları yerleştir, satırları patlat, güçlerini seç ve kuleye tırman.">
+<title>Blocklimb – SoffyGame</title>
+<meta name="description" content="Blocklimb: offline block puzzle roguelite / çevrimdışı blok bulmaca oyunu. Blokları yerleştir, satırları patlat, kuleye tırman.">
 <meta property="og:title" content="Blocklimb – SoffyGame">
-<meta property="og:description" content="Blokları yerleştir, satırları patlat, kuleye tırman.">
+<meta property="og:description" content="Place blocks, blast lines, climb the tower.">
 <meta property="og:image" content="img/banner.jpg">
 <link rel="icon" href="img/icon.png">
+<script src="lang.js"></script>
 <style>
   :root { --sand:#efe2cc; --cream:#fff6e4; --brown:#4a2c17; --gold:#f5b335; --gold-d:#d98e12; }
   * { box-sizing:border-box; }
+  html[lang=tr] .en { display:none !important; }
+  html[lang=en] .tr { display:none !important; }
   body { margin:0; font-family:"Segoe UI",system-ui,-apple-system,Roboto,sans-serif; background:var(--sand); color:var(--brown); line-height:1.6; }
   a { color:inherit; }
-  .hero { background:linear-gradient(180deg,#f7a86a 0%,#e9886b 55%,var(--sand) 100%); text-align:center; padding:28px 16px 48px; }
-  .hero img.banner { width:100%; max-width:900px; border-radius:20px; box-shadow:0 12px 32px rgba(74,44,23,.35); }
+  .hero { background:linear-gradient(180deg,#f7a86a 0%,#e9886b 55%,var(--sand) 100%); text-align:center; padding:28px 16px 48px; position:relative; }
+  #langbtn { position:absolute; top:12px; right:12px; background:var(--cream); color:var(--brown); border:0; border-radius:10px; padding:8px 14px; font-weight:700; cursor:pointer; box-shadow:0 2px 0 rgba(74,44,23,.25); }
+  .hero img.banner { width:100%; max-width:900px; border-radius:20px; box-shadow:0 12px 32px rgba(74,44,23,.35); margin-top:28px; }
   .hero h1 { font-size:2.4rem; margin:24px 0 6px; }
   .hero p { font-size:1.2rem; margin:0 auto; max-width:560px; }
-  .btn { display:inline-block; margin-top:22px; padding:14px 30px; background:var(--gold); color:var(--brown); font-weight:700; border-radius:14px; text-decoration:none; box-shadow:0 4px 0 var(--gold-d); }
-  .btn.soon { opacity:.85; cursor:default; }
+  .btn { display:inline-block; margin-top:22px; padding:14px 30px; background:var(--gold); color:var(--brown); font-weight:700; border-radius:14px; text-decoration:none; box-shadow:0 4px 0 var(--gold-d); opacity:.85; }
   main { max-width:900px; margin:0 auto; padding:24px 16px 8px; }
   h2 { font-size:1.6rem; margin:36px 0 12px; }
   .features { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:14px; }
@@ -34,15 +37,19 @@
 </head>
 <body>
 <header class="hero">
-  <img class="banner" src="img/banner.jpg" alt="Blocklimb – SoffyGame maskotu bloklardan oluşan kuleye tırmanıyor">
+  <button id="langbtn" type="button">English</button>
+  <img class="banner" src="img/banner.jpg" alt="Blocklimb – SoffyGame mascot climbing a tower of blocks">
   <h1>Blocklimb</h1>
-  <p>Blokları yerleştir, satırları patlat, kuleye tırman. Ne kadar yükseğe çıkabilirsin?</p>
-  <a class="btn soon" href="#">Google Play'de çok yakında</a>
+  <p class="tr">Blokları yerleştir, satırları patlat, kuleye tırman. Ne kadar yükseğe çıkabilirsin?</p>
+  <p class="en">Place blocks, blast lines, climb the tower. How high can you go?</p>
+  <a class="btn tr" href="#">Google Play'de çok yakında</a>
+  <a class="btn en" href="#">Coming soon on Google Play</a>
 </header>
 
 <main>
-  <h2>Nasıl oynanır?</h2>
-  <div class="features">
+  <h2 class="tr">Nasıl oynanır?</h2>
+  <h2 class="en">How to play</h2>
+  <div class="features tr">
     <div class="card"><h3>🧩 Yerleştir</h3><p>8x8'lik tahtaya her seferinde üç parçadan birini sürükleyip bırak. Dolan satır ya da sütun patlar.</p></div>
     <div class="card"><h3>🎯 Hedefi geç</h3><p>Her katın bir hedef puanı ve sınırlı hamlesi var. Hedefi aşarsan fazla puan ve kalan hamlelerin sonraki kata miras kalır.</p></div>
     <div class="card"><h3>🔥 Combo yap</h3><p>Art arda patlattıkça combo çarpanı büyür, puanlar katlanır.</p></div>
@@ -50,21 +57,38 @@
     <div class="card"><h3>🧠 Akıllı el</h3><p>Tahtada kapalı bir boşluk kalırsa tam oturan parça sıkça elinde belirir. Sıkışmak zorunda değilsin.</p></div>
     <div class="card"><h3>📴 Çevrimdışı</h3><p>İnternet gerekmez. Hesap, kayıt, takip yok. Sadece oyna.</p></div>
   </div>
+  <div class="features en">
+    <div class="card"><h3>🧩 Place</h3><p>Drag one of three pieces onto the 8x8 board. Full rows and columns blast away.</p></div>
+    <div class="card"><h3>🎯 Beat the target</h3><p>Every floor has a target score and limited moves. Extra points and leftover moves carry over to the next floor.</p></div>
+    <div class="card"><h3>🔥 Build combos</h3><p>Chain blasts to grow your combo multiplier and multiply your score.</p></div>
+    <div class="card"><h3>✨ Pick a boost</h3><p>After each floor choose gravity, bombs, a pocket, gold cells and more. Build your own strategy.</p></div>
+    <div class="card"><h3>🧠 Smart hand</h3><p>Leave a closed gap on the board and the piece that fits it often shows up in your hand. You don't have to get stuck.</p></div>
+    <div class="card"><h3>📴 Offline</h3><p>No internet needed. No account, no sign-up, no tracking. Just play.</p></div>
+  </div>
 
-  <h2>Ekran görüntüleri</h2>
-  <div class="shots">
-    <img src="img/shot1.jpg" alt="Başlangıç ekranı" loading="lazy">
-    <img src="img/shot2.jpg" alt="Oyun tahtası" loading="lazy">
-    <img src="img/shot3.jpg" alt="Patlama efekti" loading="lazy">
-    <img src="img/shot4.jpg" alt="Kat tamamlandı, güç seçimi" loading="lazy">
-    <img src="img/shot5.jpg" alt="Başlangıç bonusu" loading="lazy">
+  <h2 class="tr">Ekran görüntüleri</h2>
+  <h2 class="en">Screenshots</h2>
+  <div class="shots tr">
+    <img src="img/shot1.jpg" alt="Start screen" loading="lazy">
+    <img src="img/shot2.jpg" alt="Game board" loading="lazy">
+    <img src="img/shot3.jpg" alt="Blast effect" loading="lazy">
+    <img src="img/shot4.jpg" alt="Floor clear, boost choice" loading="lazy">
+    <img src="img/shot5.jpg" alt="Starting bonus" loading="lazy">
+  </div>
+  <div class="shots en">
+    <img src="img/shot1_en.jpg" alt="Start screen" loading="lazy">
+    <img src="img/shot2_en.jpg" alt="Game board" loading="lazy">
+    <img src="img/shot3_en.jpg" alt="Blast effect" loading="lazy">
+    <img src="img/shot4_en.jpg" alt="Floor clear, boost choice" loading="lazy">
+    <img src="img/shot5_en.jpg" alt="Starting bonus" loading="lazy">
   </div>
 </main>
 
 <footer>
-  <img src="img/icon.png" alt="Blocklimb ikonu"><br>
+  <img src="img/icon.png" alt="Blocklimb icon"><br>
   <strong>SoffyGame</strong><br>
-  <a href="privacy.html">Gizlilik Politikası</a>
+  <a class="tr" href="privacy.html">Gizlilik Politikası</a>
+  <a class="en" href="privacy.html">Privacy Policy</a>
 </footer>
 </body>
 </html>
